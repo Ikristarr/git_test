@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AID Entrepreneur Hub — concept prototype for Aalborg Institute for Development." />
+  <title>AID Entrepreneur Hub — Concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brandmark">A</div><div><strong>AID</strong><span>Entrepreneur Hub</span></div></div>
+      <div class="concept-pill">Concept prototype</div>
+      <nav id="nav">
+        <button class="nav-item active" data-view="dashboard"><span>◫</span> Dashboard</button>
+        <button class="nav-item" data-view="program"><span>▣</span> My Program</button>
+        <button class="nav-item" data-view="funding"><span>€</span> Funding</button>
+        <button class="nav-item" data-view="assistant"><span>✦</span> AI Assistant</button>
+        <button class="nav-item" data-view="mentors"><span>◎</span> Mentors</button>
+        <button class="nav-item" data-view="resources"><span>⌘</span> Resources</button>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="profile-mini"><div class="avatar">AM</div><div><strong>Anna M.</strong><span>Founder · Denmark</span></div></div>
+        <small>Unofficial concept built for AID</small>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div><p class="eyebrow">AALBORG INSTITUTE FOR DEVELOPMENT</p><h1 id="page-title">Good morning, Anna.</h1></div>
+        <div class="top-actions"><button class="icon-btn">⌕</button><button class="icon-btn">◌</button><button class="primary small" data-view="assistant">Ask AID AI ✦</button></div>
+      </header>
+
+      <section id="dashboard" class="view active-view">
+        <div class="hero-card">
+          <div class="hero-copy"><span class="tag">CURRENT PROGRAM</span><h2>Keys to Europe’s Money</h2><p>Build a funding-ready business with practical guidance, mentorship and European funding opportunities.</p><div class="hero-actions"><button class="primary" data-view="program">Continue program</button><button class="secondary" data-view="funding">Explore funding</button></div></div>
+          <div class="hero-progress"><div class="ring" style="--p:72"><div><strong>72%</strong><span>readiness</span></div></div><p>12 of 17 milestones completed</p></div>
+        </div>
+
+        <div class="stats-grid">
+          <article><span>Funding readiness</span><strong>72%</strong><small>↑ 8% this month</small></article>
+          <article><span>Program progress</span><strong>64%</strong><small>8 modules completed</small></article>
+          <article><span>Mentor sessions</span><strong>4</strong><small>Next: Sep 1</small></article>
+          <article><span>Saved opportunities</span><strong>6</strong><small>2 closing soon</small></article>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel journey"><div class="panel-head"><div><span class="tag muted">YOUR JOURNEY</span><h3>From idea to international growth</h3></div><button class="text-btn" data-view="program">View program →</button></div>
+            <div class="stage-row"><div class="stage done"><i>✓</i><b>Idea</b><span>100%</span></div><div class="connector done"></div><div class="stage done"><i>✓</i><b>Launch</b><span>85%</span></div><div class="connector half"></div><div class="stage current"><i>3</i><b>Grow</b><span>55%</span></div><div class="connector"></div><div class="stage"><i>4</i><b>Expand</b><span>20%</span></div></div>
+          </article>
+          <article class="panel next-session"><span class="tag muted">NEXT SESSION</span><div class="session-date"><strong>01</strong><span>SEP<br>10:00</span></div><h3>EU Funding Opportunities</h3><p>with Mette Sørensen · Funding Advisor</p><button class="secondary full" id="join-session">Add to calendar</button></article>
+        </div>
+
+        <div class="grid-2 lower">
+          <article class="panel"><div class="panel-head"><div><span class="tag muted">NEXT UP</span><h3>Continue learning</h3></div></div>
+            <div class="module-row"><div class="module-icon">04</div><div class="grow"><b>Building a fundable business model</b><span>Module 4 · 28 min</span><div class="bar"><i style="width:35%"></i></div></div><button class="circle-btn" data-view="program">→</button></div>
+          </article>
+          <article class="panel"><div class="panel-head"><div><span class="tag muted">RECOMMENDED FOR YOU</span><h3>Funding opportunities</h3></div><button class="text-btn" data-view="funding">See all →</button></div>
+            <div class="fund-mini"><span class="flag">EU</span><div><b>Erasmus for Young Entrepreneurs</b><small>Mobility · Up to €6,600</small></div><span class="match">92% match</span></div>
+            <div class="fund-mini"><span class="flag dk">DK</span><div><b>SMV:Digital</b><small>Digitalisation · Up to 100,000 DKK</small></div><span class="match">87% match</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="program" class="view">
+        <div class="section-intro"><span class="tag">MY PROGRAM</span><h2>Keys to Europe’s Money</h2><p>Your practical pathway from funding strategy to investor readiness.</p></div>
+        <div class="program-layout">
+          <div class="module-list" id="module-list"></div>
+          <aside class="progress-card"><span class="tag muted">PROGRAM PROGRESS</span><div class="big-number"><strong id="program-percent">64%</strong></div><div class="bar large"><i id="program-bar" style="width:64%"></i></div><p id="program-copy">8 of 12 modules complete</p><hr><b>Certificate eligibility</b><p>Complete all modules and one mentor review.</p></aside>
+        </div>
+      </section>
+
+      <section id="funding" class="view">
+        <div class="section-intro row"><div><span class="tag">FUNDING FINDER</span><h2>Opportunities matched to your business</h2><p>Discover relevant grants, programmes and financing pathways.</p></div><button class="primary">Update profile</button></div>
+        <div class="filter-row"><button class="filter active">All</button><button class="filter">EU</button><button class="filter">Denmark</button><button class="filter">Digitalisation</button><button class="filter">International growth</button></div>
+        <div id="funding-list" class="funding-list"></div>
+      </section>
+
+      <section id="assistant" class="view">
+        <div class="ai-layout">
+          <div class="ai-main"><div class="ai-heading"><div class="ai-orb">✦</div><div><span class="tag">AID AI BUSINESS ASSISTANT</span><h2>What are you working on?</h2><p>Get practical guidance based on your program stage and business profile.</p></div></div>
+            <div class="suggestions"><button class="prompt-chip">Am I ready to apply for funding?</button><button class="prompt-chip">Review my value proposition</button><button class="prompt-chip">What should I prepare for my mentor?</button></div>
+            <div class="chat-window" id="chat-window"><div class="chat ai"><span>✦</span><p>Hi Anna. I can help you navigate your AID program, funding readiness, business strategy and next steps. What would you like to work on?</p></div></div>
+            <form id="chat-form" class="chat-form"><input id="chat-input" placeholder="Ask about funding, strategy, your program…" autocomplete="off"><button class="primary">Send ↑</button></form>
+          </div>
+          <aside class="context-card"><span class="tag muted">YOUR CONTEXT</span><h3>What I’m using</h3><div class="context-item"><i>✓</i><div><b>Business profile</b><span>Sustainable consumer goods</span></div></div><div class="context-item"><i>✓</i><div><b>Program progress</b><span>Keys to Europe’s Money · 64%</span></div></div><div class="context-item"><i>✓</i><div><b>Funding readiness</b><span>72% · Growth stage</span></div></div><p class="privacy">This is a concept demo. No personal data is stored.</p></aside>
+        </div>
+      </section>
+
+      <section id="mentors" class="view">
+        <div class="section-intro"><span class="tag">MENTORSHIP</span><h2>Learn from people who’ve done it</h2><p>Book focused sessions around funding, growth, digitalisation and market entry.</p></div>
+        <div id="mentor-grid" class="mentor-grid"></div>
+      </section>
+
+      <section id="resources" class="view">
+        <div class="section-intro"><span class="tag">RESOURCE LIBRARY</span><h2>Tools you can use today</h2><p>Templates and practical resources designed to move your business forward.</p></div>
+        <div class="resource-grid" id="resource-grid"></div>
+      </section>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
